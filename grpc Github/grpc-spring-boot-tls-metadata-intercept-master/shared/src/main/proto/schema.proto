@@ -1,0 +1,19 @@
+
+syntax = "proto3";
+option java_multiple_files = true;
+option java_package = "com.grpc.shared";
+
+package com.grpc;
+
+message Request {
+  string lowerCase = 1;
+}
+
+message Response {
+  string upperCase = 1;
+}
+
+service Service {
+  rpc getUpperCaseString(Request) returns(Response) {}
+}
+

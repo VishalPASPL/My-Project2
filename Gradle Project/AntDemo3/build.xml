@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project default="run" name="Ant Demo Project">
+    <target name="run" depends="compile">
+
+    </target>
+    <target name="compile">
+        <javac includeantruntime="false" srcdir="./src" destdir="staging"/>
+    </target>
+</project>
+<!--<project name="banking" >-->
+<!--    <echo message="Welcome to banking"/>-->
+<!--<target >-->
+<!--    <echo message="Welcome to saving section"/>-->
+<!--</target>-->
+<!--    <target>-->
+<!--        <echo message="Welcome to loans section"/>-->
+<!--    </target>-->
+<!--    <target >-->
+<!--        <echo message="Welcome to credit card section"/>-->
+<!--    </target>-->
+<!--    <echo message="Welcome to banking end"/>-->
+<!--</project>-->
